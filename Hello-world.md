@@ -1,0 +1,1 @@
+this is just here for the `ncruces/go-coverage-report@v0` to work it's magic
